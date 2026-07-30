@@ -1,0 +1,16 @@
+# Exclusión del archivo HTML original y obsoleto de Typora
+El Niño y los Mercados Financieros.html
+
+# Archivos del sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Carpetas de desarrollo y logs locales
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/
